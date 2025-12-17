@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700&display=swap');
+
+:root {
+  --brand-yellow: #ffdc04;  /* <- AQUI É A ROOT! As vars de cor */
+  --brand-light: #fff8cc;
+  --brand-dark: #2c2c2c;
+  --muted: #F4F4F4;
+  --content-w: 1100px;
+  --header-h: 72px;
+}
+
+html, body {
+  font-family: 'Inter', sans-serif;
+  background: var(--muted);
+  color: #111;
+  scroll-behavior: smooth;
+}
+
+.header-inner, .section-inner {
+  max-width: var(--content-w);
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+header { height: var(--header-h); }
+
+section[id] { scroll-margin-top: calc(var(--header-h) + 16px); }
